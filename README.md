@@ -1,2 +1,10 @@
 # Droidadda
 Droidadda Template CSS File hosting 
+
+---
+
+## Author
+
+**Sunmughan Swamy** — Founder and CEO, [Codeair Software Solutions](https://codeair.tech)
+
+GitHub: https://github.com/sunmughan
